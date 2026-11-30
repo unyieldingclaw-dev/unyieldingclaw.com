@@ -74,7 +74,7 @@ import ProjectCard from '../../components/ProjectCard.astro';
           href="/work/personal-memory-bank/"
           eyebrow="AI engineering · Context systems"
           description="Project memory for AI-assisted development, with explicit authority, freshness checks, diagnostics, hooks, drift detection, review workflows, and CI."
-          status="Open source"
+          status="Private case study"
           tags={['Context', 'Governance', 'CLI', 'Developer productivity']}
           tone="blue"
           visual="pmb"
@@ -108,6 +108,52 @@ import ProjectCard from '../../components/ProjectCard.astro';
           tags={['React', 'PWA', 'Telemetry', 'Analytics']}
           tone="copper"
           visual="pitlogic"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="new-projects-title">
+    <div class="shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">New projects &amp; research</p>
+          <h2 id="new-projects-title">Still asking the useful questions.</h2>
+        </div>
+        <p class="section-intro">These projects are at different stages. A design study, a reserved identity, and a small experiment are useful work. They are not three shipped applications.</p>
+      </div>
+      <div class="project-grid">
+        <ProjectCard
+          title="Project X-Ray"
+          href="/work/project-x-ray/"
+          eyebrow="Codebase intelligence"
+          description="An evidence-first design for exploring code relationships. The UX prototype tests how to investigate a path; it does not scan or trace a real repository."
+          status="Design / UX study"
+          tags={['Architecture', 'Evidence', 'Local-first', 'UX prototype']}
+          tone="blue"
+          icon="xray"
+          linkLabel="Explore the design"
+        />
+        <ProjectCard
+          title="MAGOO"
+          href="/work/magoo/"
+          eyebrow="AI engineering observability"
+          description="A proposed read-only observatory for understanding engineering-tool activity. The identity and boundaries exist; the app and integrations do not yet."
+          status="Branding / concept"
+          tags={['Read-only', 'Observability', 'Evidence', 'Boundaries']}
+          tone="slate"
+          icon="magoo"
+          linkLabel="Read the concept"
+        />
+        <ProjectCard
+          title="Agent Context Integrity Lab"
+          href="https://github.com/unyieldingclaw-dev/agent-context-integrity-lab"
+          eyebrow="Public research · Synthetic experiments"
+          description="Small experiments on instruction authority, handoffs, and scope retention. An initial text-only pilot has provisional observations—not a model leaderboard."
+          status="Research pilot"
+          tags={['Context integrity', 'Handoffs', 'Ollama', 'Evaluation']}
+          tone="blue"
+          linkLabel="Open the research"
         />
       </div>
     </div>

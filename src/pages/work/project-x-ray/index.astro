@@ -1,0 +1,31 @@
+---
+import CaseStudyLayout from '../../../layouts/CaseStudyLayout.astro';
+---
+
+<CaseStudyLayout
+  title="Project X-Ray"
+  description="An evidence-first codebase intelligence design and UX study by Eric Nolan. A navigation prototype, not a working scanner."
+  eyebrow="Codebase intelligence · Design study"
+  lede="Opening a repository should not mean rebuilding its architecture in my head from scratch. X-Ray explores how to make code relationships easier to investigate—and keep the limits of the evidence visible while I follow a path."
+  status="Discovery / UX prototype"
+  access="Private repository · Public-safe overview"
+  tags={['Architecture', 'Evidence', 'Local-first', 'UX design']}
+  icon="xray"
+  sections={['The question', 'Two ways to investigate', 'What exists and what is next']}
+>
+  <section id="case-note-1" tabindex="-1">
+    <h2>The question</h2>
+    <p>I want to open a repository, get oriented, and investigate how its parts connect without treating every line on a graph as proof of runtime behavior. A relationship found in source code can be useful evidence. It is not automatically a verified execution path.</p>
+    <p>X-Ray is an independent design for exploring those relationships. The first useful test is whether a small, deterministic scan and an evidence-backed graph help on real repositories more than the code search and agent workflows I already use. That value still needs to be established.</p>
+  </section>
+  <section id="case-note-2" tabindex="-1">
+    <h2>Two ways to investigate</h2>
+    <p>The offline UX study explores two complementary views. Investigation Desk is for orientation and relationships. Trace Rail is for inspecting a candidate path one step at a time. The question is how to keep source evidence, uncertainty, and the next useful action close together.</p>
+    <p>The prototype uses a fictional repository, graph, code snippets, source locations, and counts. It is a study of navigation and evidence presentation. It does not scan code or trace execution.</p>
+  </section>
+  <section id="case-note-3" tabindex="-1">
+    <h2>What exists and what is next</h2>
+    <p>The repository contains product and technical design documents, evaluation decisions, an interactive UX prototype, and the approved X-Ray Stingray identity. No executable scanner, server, provider integration, or real-codebase benchmark has been established.</p>
+    <p>The next milestone is evidence of usefulness on a small set of personal repositories. Parser and interface choices should follow that evidence. Any work deployment would need its own approval and isolated sources, settings, and providers. Personal tooling is not permission to move employer code into it.</p>
+  </section>
+</CaseStudyLayout>

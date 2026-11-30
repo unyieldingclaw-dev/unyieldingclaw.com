@@ -1,4 +1,6 @@
 ---
+import { projectIcons } from '../data/project-icons';
+
 interface Props {
   title: string;
   href: string;
@@ -8,6 +10,7 @@ interface Props {
   tags?: string[];
   tone?: 'blue' | 'emerald' | 'copper' | 'slate' | 'gold';
   linkLabel?: string;
+  icon?: string;
   visual?: 'pmb' | 'acr' | 'harness' | 'sidequest' | 'pitlogic' | 'tipsy' | 'bowling';
 }
 
@@ -21,6 +24,7 @@ const {
   tone = 'blue',
   linkLabel = 'Read case study',
   visual,
+  icon,
 } = Astro.props;
 
 const inferredVisual =
@@ -33,6 +37,8 @@ const inferredVisual =
    href.includes('/tipsy-bunghole/') ? 'tipsy' :
    href.includes('/bowling-tracker/') ? 'bowling' :
    undefined);
+
+const iconSrc = projectIcons[icon ?? inferredVisual ?? ''];
 
 const mark = title
   .split(/\s+/)
@@ -48,10 +54,13 @@ const mark = title
 >
   {inferredVisual && <div class={`project-card__art project-card__art--${inferredVisual}`} aria-hidden="true"></div>}
   <div class="project-card__veil" aria-hidden="true"></div>
-  <div class="project-card__mark" aria-hidden="true">{mark}</div>
-  <div class="project-card__top">
-    <p class="project-kicker">{eyebrow}</p>
-    {status && <span class="status-chip">{status}</span>}
+  {!iconSrc && <div class="project-card__mark" aria-hidden="true">{mark}</div>}
+  <div class="project-card__identity">
+    {iconSrc && <img class="project-app-icon" src={iconSrc} width="64" height="64" alt="" loading="lazy" decoding="async" />}
+    <div class="project-card__top">
+      <p class="project-kicker">{eyebrow}</p>
+      {status && <span class="status-chip">{status}</span>}
+    </div>
   </div>
   <h3>{title}</h3>
   <p>{description}</p>

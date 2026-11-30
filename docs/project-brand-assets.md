@@ -1,0 +1,42 @@
+# Project brand assets
+
+Unpublished review prepared 2026-11-28. Nolan approved the PitLogic original-copper identity and integration on 2026-11-29. Nolan subsequently approved publication of the reviewed website preview. App integration remains separate.
+
+Repository exports are copied without alteration. PitLogic is the approved emblem-only crop described below. Assets render with object-fit: contain, without CSS cropping or recoloring. The site’s own sawblade identity remains unchanged.
+
+| Site asset | Source repository | File | Source revision |
+| --- | --- | --- | --- |
+| pmb | personal-memory-bank | `assets/branding/icon-128.png` | `63a8542418f0c1f33d4b5326582187b216fce7ed` |
+| acr | ai-code-review-agent | `assets/branding/icon-128.png` | `4ae5b61e373c3fe8760e84ea6022303ae6b892cc` |
+| harness | harness-engineering | `assets/branding/icon-128.png` | `b6d5d4b7fa099f49ccbcac3b4077b09b1032df57` |
+| magoo | MAGOO | `assets/branding/icon-128.png` | `b86fb8c95edeaa9e15e2478884ba75bd0735eff2` |
+| project-x-ray | project-x-ray | `assets/branding/icon-128.png` | `7a562b3f7597e8754f47cc155c0e43503ef8b6a9` |
+| sidequest | side-quest-atlas | `side_quest_atlas/web/icons/Icon-192.png` | `3c3b097468c3744f8fd6b7a064006c7daa032af1` |
+| tipsy | tipsy-bunghole | `public/icon-192.png` | `83f6667c26f1ac8a99ee1e342980e91d3309b75e` |
+| pitlogic | Approved ChatGPT copper master | emblem-only PNG export | See source hash below |
+
+SQA comes from `claude/branding-wordmark-c`, whose branding README records owner sign-off for C — Signature on 2026-11-25. Its main branch still contains the Flutter placeholder icon.
+
+HE and MAGOO use raster derivatives of the approved artwork, rather than their simplified SVG interpretations. PMB and ACR are the committed PNG icon exports described by their branding READMEs. X-Ray uses the small-size icon tile recommended by its brand guide. Tipsy uses its committed app icon, not the event artwork.
+
+## Scope and remaining limits
+
+- PinPlot: the repository contains a 1.8 MB `assets/images/logo.png`, but the available file connector cannot return its bytes. The branch README still says Frame Of Reference. Keep the current website identity until the approved icon and final display name can be verified.
+- Project X-Ray: discovery/design and a fictional-data UX prototype; no working scanner claim.
+- MAGOO: placeholder / branding only; no working app or integrations claim.
+- ACIL: public synthetic text-only pilot, with provisional observations; link to research instead of presenting it as a shipped application.
+- PMB is now a private repository; the preview corrects its access badge and removes its repository CTA. Existing source-linked evidence was not republished or expanded.
+
+## Review scope
+
+Home and Work project cards, project-page hero icons, HE hero icon, X-Ray/MAGOO overview pages, and the new-project/research section on Work. Intentional tilts, background art, the site header brand, and interactive effects are retained. Build and whitespace checks passed; browser and accessibility checks remain required before deployment.
+
+## Approved PitLogic integration
+
+The selected primary identity is the original layered copper artwork, not the flattened SVG redraw. Nolan approved an underline-free lockup and a separate favicon adaptation after reviewing Antigravity’s final candidates.
+
+The website uses only the emblem, without text or underline. `public/project-icons/pitlogic.png` is a 256 × 256 PNG, exported with Lanczos downsampling from crop `(208, 48, 1040, 880)` of the untouched 1254 × 1254 copper master. The full flame and original dark background remain; no artwork was regenerated or recolored.
+
+Master SHA-256: `96f144a00c1a24097c50f20e701b51466a540ec88076ac47eb7a068a96fbdb48`.
+
+The underline-free full lockup and favicon SVG currently live in the laptop brand lab; their exact production files have not been transferred here. They are not reconstructed from screenshots or substituted with a new redraw. The website favicon remains the site’s own sawblade identity. App integration is a separate stage.
