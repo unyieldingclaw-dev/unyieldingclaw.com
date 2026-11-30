@@ -6047,7 +6047,7 @@ nav a:focus-visible,
 }
 
 .project-card__art--pitlogic {
-  background-image: url('/work-art/pitlogic.png');
+  background-image: url('/work-art/pitlogic-telemetry.svg');
   background-position: center;
   filter: saturate(1.18) contrast(1.1) brightness(0.68);
 }
@@ -6166,7 +6166,7 @@ nav a:focus-visible,
 }
 
 .case-hero__art--pitlogic {
-  background-image: url('/work-art/pitlogic.png');
+  background-image: url('/work-art/pitlogic-telemetry.svg');
   background-position: center;
   filter: saturate(1.16) contrast(1.1) brightness(0.58);
 }
