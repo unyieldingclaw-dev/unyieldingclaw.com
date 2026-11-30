@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="field" x2="1" y2="1"><stop stop-color="#06111e"/><stop offset="1" stop-color="#102536"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#7191a6" stroke-opacity=".09"/></pattern>
+  </defs>
+  <path fill="url(#field)" d="M0 0h1440v900H0z"/>
+  <path fill="url(#grid)" d="M0 0h1440v900H0z"/>
+  <!-- Instrument illustration, not a manufacturer-specific probe or measured data.
+       Keep the focal instrument on the right; page overlays protect the copy. -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1195 172C1240 70 1340 72 1380 128S1365 245 1440 280" stroke="#69808e" stroke-opacity=".48" stroke-width="8"/>
+    <g transform="translate(1100 370) rotate(27)">
+      <rect x="-39" y="-202" width="78" height="178" rx="21" fill="#162c3b" stroke="#8196a2" stroke-opacity=".62" stroke-width="5"/>
+      <path d="M-27-166H27M-27-147H27M-27-128H27M-27-109H27" stroke="#8196a2" stroke-opacity=".32" stroke-width="3"/>
+      <path d="M-17-24H17V247L0 300-17 247Z" fill="#132b3a" stroke="#8196a2" stroke-opacity=".68" stroke-width="5"/>
+      <path d="M-3 4V241" stroke="#a8b8c2" stroke-opacity=".36" stroke-width="3"/>
+      <path d="M-40-39H40" stroke="#d08a54" stroke-opacity=".65" stroke-width="5"/>
+    </g>
+    <g stroke="#8eafc0" stroke-opacity=".25" stroke-width="2">
+      <path d="M900 230H958M929 201V259M1300 425H1358M1329 396V454"/>
+      <path d="M780 790H1390M800 790V575"/>
+      <path d="M860 780V800M980 780V800M1100 780V800M1220 780V800M1340 780V800"/>
+    </g>
+    <!-- Warm-up, stall, final rise: decorative telemetry, without numerical claims. -->
+    <path d="M790 754C846 752 869 685 923 675S1010 671 1060 670S1138 665 1171 623S1232 545 1284 535S1352 528 1412 508" stroke="#cb8750" stroke-opacity=".68" stroke-width="6"/>
+    <g fill="#102536" stroke="#d49964" stroke-opacity=".75" stroke-width="4"><circle cx="923" cy="675" r="9"/><circle cx="1060" cy="670" r="9"/><circle cx="1284" cy="535" r="9"/></g>
+    <path d="M1000 817C1060 807 1060 775 1110 770S1210 765 1260 727" stroke="#cb8750" stroke-opacity=".17" stroke-width="3"/>
+  </g>
+</svg>
