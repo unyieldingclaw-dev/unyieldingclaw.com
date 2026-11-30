@@ -11,7 +11,7 @@ interface Props {
   tone?: 'blue' | 'emerald' | 'copper' | 'slate' | 'gold';
   linkLabel?: string;
   icon?: string;
-  visual?: 'pmb' | 'acr' | 'harness' | 'sidequest' | 'pitlogic' | 'tipsy' | 'bowling';
+  visual?: 'pmb' | 'acr' | 'harness' | 'sidequest' | 'pitlogic' | 'tipsy' | 'bowling' | 'xray' | 'magoo' | 'contextlab';
 }
 
 const {
@@ -54,7 +54,7 @@ const mark = title
 >
   {inferredVisual && <div class={`project-card__art project-card__art--${inferredVisual}`} aria-hidden="true"></div>}
   <div class="project-card__veil" aria-hidden="true"></div>
-  {!iconSrc && <div class="project-card__mark" aria-hidden="true">{mark}</div>}
+  {!iconSrc && !inferredVisual && <div class="project-card__mark" aria-hidden="true">{mark}</div>}
   <div class="project-card__identity">
     {iconSrc && <img class="project-app-icon" src={iconSrc} width="64" height="64" alt="" loading="lazy" decoding="async" />}
     <div class="project-card__top">

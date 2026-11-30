@@ -2120,3 +2120,20 @@ body { background:radial-gradient(circle at 88% 8%,rgba(47,111,237,.065),transpa
 }
 .project-app-icon { width: 4rem; height: 4rem; }
 .project-hero-icon { width: 5rem; height: 5rem; margin-bottom: 1.25rem; }
+
+/* New project illustrations share the featured-card treatment, not product screenshots. */
+.project-card--xray { --project-accent: #73b9eb; }
+.project-card--magoo { --project-accent: #62ccc9; }
+.project-card--contextlab { --project-accent: #91b3d9; }
+.project-card__art--xray, .case-hero__art--xray {
+  background-image: url('/work-art/project-x-ray.svg');
+  background-position: center;
+}
+.project-card__art--magoo, .case-hero__art--magoo {
+  background-image: url('/work-art/magoo.svg');
+  background-position: center;
+}
+.project-card__art--contextlab, .case-hero__art--contextlab {
+  background-image: url('/work-art/context-integrity-lab.svg');
+  background-position: center;
+}
