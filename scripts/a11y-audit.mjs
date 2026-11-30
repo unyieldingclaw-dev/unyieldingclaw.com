@@ -16,6 +16,8 @@ const routes = [
   '/work/pitlogic/',
   '/work/tipsy-bunghole/',
   '/work/bowling-tracker/',
+  '/work/project-x-ray/',
+  '/work/magoo/',
 ];
 
 const viewports = [

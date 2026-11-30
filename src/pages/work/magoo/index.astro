@@ -1,0 +1,32 @@
+---
+import CaseStudyLayout from '../../../layouts/CaseStudyLayout.astro';
+---
+
+<CaseStudyLayout
+  title="MAGOO"
+  description="MAGOO is Eric Nolan's proposed read-only AI engineering observatory. Branding and boundaries exist; no application or provider integrations have shipped."
+  eyebrow="AI engineering observability · Concept"
+  lede="I want to understand what my engineering tools are doing without building another system that quietly starts managing them. MAGOO is the name and boundary for that idea: observe, compare, understand."
+  status="Placeholder / branding only"
+  access="Public repository · License not yet selected"
+  tags={['Read-only', 'Observability', 'Source evidence', 'Boundaries']}
+  icon="magoo"
+  repoUrl="https://github.com/unyieldingclaw-dev/MAGOO"
+  sections={['What I want to understand', 'The boundaries come first', 'What exists today']}
+>
+  <section id="case-note-1" tabindex="-1">
+    <h2>What I want to understand</h2>
+    <p>MAGOO stands for Magnifying AI Gazing Observable Oracle. The intended product is a read-only observatory for activity, usage, limits, and signals from engineering tools—where the underlying sources permit reliable access.</p>
+    <p>The glasses and the Oracle name are playful. The evidence requirements are not. A missing metric should remain missing. An estimate should not quietly become a measurement, and a dashboard should not become a new authority over the tools it observes.</p>
+  </section>
+  <section id="case-note-2" tabindex="-1">
+    <h2>The boundaries come first</h2>
+    <p>MAGOO is not an autonomous orchestrator, model router, permission broker, or unattended actor. The proposed scope is observation. Provider access, available metrics, API limits, and data quality all need to be checked before an integration earns a place.</p>
+    <p>Home and Work would remain separate deployments. Sharing a codebase would not authorize sharing credentials, telemetry, storage, or identities. The project is independent of PMB, ACR, and Harness Engineering.</p>
+  </section>
+  <section id="case-note-3" tabindex="-1">
+    <h2>What exists today</h2>
+    <p>The repository reserves the identity, contains the approved branding, and records the agreed boundaries. There is no application implementation, provider integration, telemetry collection, or running service. No proposed capability has been validated or shipped.</p>
+    <p>The next useful step is verifying which source-owned facts can actually be read and whether they answer a recurring question. The logo does not justify a database, framework, agents, or background service.</p>
+  </section>
+</CaseStudyLayout>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import { projectIcons } from '../data/project-icons';
 
 interface Props {
   title: string;
@@ -12,6 +13,7 @@ interface Props {
   repoUrl?: string;
   liveUrl?: string;
   tone?: 'blue' | 'emerald' | 'copper' | 'gold' | 'slate';
+  icon?: string;
   visual?: 'pmb' | 'acr' | 'sidequest' | 'pitlogic' | 'tipsy' | 'bowling';
   sections?: string[];
 }
@@ -28,8 +30,11 @@ const {
   liveUrl,
   tone = 'blue',
   visual,
+  icon,
   sections = [],
 } = Astro.props;
+
+const iconSrc = projectIcons[icon ?? visual ?? ''];
 
 const mark = title
   .split(/\s+/)
@@ -48,6 +53,7 @@ const mark = title
 
       <div class="case-hero__grid case-hero__grid--wow">
         <div class="case-hero__copy">
+          {iconSrc && <img class="project-hero-icon" src={iconSrc} width="80" height="80" alt="" decoding="async" />}
           <div class="case-hero__meta">
             <span>CASE STUDY</span>
             <span>{eyebrow}</span>
@@ -65,7 +71,7 @@ const mark = title
         </div>
 
         <aside class="case-signal-board" aria-label="Project snapshot">
-          <div class="case-signal-mark" aria-hidden="true">{mark}</div>
+          {!iconSrc && <div class="case-signal-mark" aria-hidden="true">{mark}</div>}
           <div class="case-signal-row">
             <span>Status</span>
             <strong>{status}</strong>
