@@ -40,3 +40,9 @@ The website uses only the emblem, without text or underline. `public/project-ico
 Master SHA-256: `96f144a00c1a24097c50f20e701b51466a540ec88076ac47eb7a068a96fbdb48`.
 
 The underline-free full lockup and favicon SVG currently live in the laptop brand lab; their exact production files have not been transferred here. They are not reconstructed from screenshots or substituted with a new redraw. The website favicon remains the site’s own sawblade identity. App integration is a separate stage.
+
+## MAGOO round-lens identity and research artwork — 2026-11-30
+
+Nolan selected the gear-and-round-glasses master, retaining the original lower layered shape. Gemini prepared Balanced crops in `C:\Users\Mizzo\Claude\MAGOO-Brand-Lab`; Nolan supplied the 128px Balanced export directly for this website. `public/project-icons/magoo.png` is that exact file (SHA-256 `a019217b80df7ae09ea41dfe4788b99c46c2edcecbb79ecf1d056b66d6959eaf`). The portfolio retains its own sawblade favicon.
+
+The X-Ray, MAGOO, and Context Integrity Lab SVG backgrounds are decorative conceptual illustrations, not application screenshots, measurements, or evidence of shipped functionality. They use the featured-card navy treatment while preserving existing stage badges, copy, links, and interactions. X-Ray and MAGOO case-study heroes use their respective card artwork. The lab's fallback initials are suppressed when artwork is present; no new lab logo is implied.
