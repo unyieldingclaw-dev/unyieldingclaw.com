@@ -21,7 +21,7 @@ HE and MAGOO use raster derivatives of the approved artwork, rather than their s
 
 ## Scope and remaining limits
 
-- PinPlot: the repository contains a 1.8 MB `assets/images/logo.png`, but the available file connector cannot return its bytes. The branch README still says Frame Of Reference. Keep the current website identity until the approved icon and final display name can be verified.
+- Frame of Reference (repo `unyieldingclaw-dev/frame-of-reference`, formerly `Bowling-Tracker` / PinPlot): product display name confirmed as Frame of Reference; the repository contains a 1.8 MB `assets/images/logo.png` candidate, pending final icon approval before adding to `public/project-icons/`. Keep the existing `/work/bowling-tracker/` route and current website visual until an approved icon is finalized.
 - Project X-Ray: discovery/design and a fictional-data UX prototype; no working scanner claim.
 - MAGOO: placeholder / branding only; no working app or integrations claim.
 - ACIL: public synthetic text-only pilot, with provisional observations; link to research instead of presenting it as a shipped application.
