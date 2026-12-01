@@ -6,6 +6,7 @@ export const projectIcons: Record<string, string> = {
   sidequest: '/project-icons/sidequest.png',
   pitlogic: '/project-icons/pitlogic.png',
   tipsy: '/project-icons/tipsy.png',
+  bowling: '/project-icons/frame-of-reference.png',
   xray: '/project-icons/project-x-ray.png',
   magoo: '/project-icons/magoo.png',
 };
