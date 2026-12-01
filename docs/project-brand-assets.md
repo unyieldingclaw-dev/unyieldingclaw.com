@@ -14,6 +14,7 @@ Repository exports are copied without alteration. PitLogic is the approved emble
 | sidequest | side-quest-atlas | `side_quest_atlas/web/icons/Icon-192.png` | `3c3b097468c3744f8fd6b7a064006c7daa032af1` |
 | tipsy | tipsy-bunghole | `public/icon-192.png` | `83f6667c26f1ac8a99ee1e342980e91d3309b75e` |
 | pitlogic | Approved ChatGPT copper master | emblem-only PNG export | See source hash below |
+| frame-of-reference | frame-of-reference | `assets/images/logo.png` (direct 128 × 128 Lanczos resize) | `18d903349a78489a090d7fc9f8067d16b8886943` |
 
 SQA comes from `claude/branding-wordmark-c`, whose branding README records owner sign-off for C — Signature on 2026-11-25. Its main branch still contains the Flutter placeholder icon.
 
@@ -21,7 +22,7 @@ HE and MAGOO use raster derivatives of the approved artwork, rather than their s
 
 ## Scope and remaining limits
 
-- Frame of Reference (repo `unyieldingclaw-dev/frame-of-reference`, formerly `Bowling-Tracker` / PinPlot): product display name confirmed as Frame of Reference; the repository contains a 1.8 MB `assets/images/logo.png` candidate, pending final icon approval before adding to `public/project-icons/`. Keep the existing `/work/bowling-tracker/` route and current website visual until an approved icon is finalized.
+- Frame of Reference (repo `unyieldingclaw-dev/frame-of-reference`, formerly `Bowling-Tracker` / PinPlot): primary artwork approved on 2026-12-01 (`public/project-icons/frame-of-reference.png`, direct 128 × 128 Lanczos resize of `assets/images/logo.png`). Keeps the existing `/work/bowling-tracker/` route, card background illustration, and portfolio sawblade favicon; application launcher icons and dedicated favicons remain a separate pass.
 - Project X-Ray: discovery/design and a fictional-data UX prototype; no working scanner claim.
 - MAGOO: placeholder / branding only; no working app or integrations claim.
 - ACIL: public synthetic text-only pilot, with provisional observations; link to research instead of presenting it as a shipped application.
@@ -46,3 +47,14 @@ The underline-free full lockup and favicon SVG currently live in the laptop bran
 Nolan selected the gear-and-round-glasses master, retaining the original lower layered shape. Gemini prepared Balanced crops in `C:\Users\Mizzo\Claude\MAGOO-Brand-Lab`; Nolan supplied the 128px Balanced export directly for this website. `public/project-icons/magoo.png` is that exact file (SHA-256 `a019217b80df7ae09ea41dfe4788b99c46c2edcecbb79ecf1d056b66d6959eaf`). The portfolio retains its own sawblade favicon.
 
 The X-Ray, MAGOO, and Context Integrity Lab SVG backgrounds are decorative conceptual illustrations, not application screenshots, measurements, or evidence of shipped functionality. They use the featured-card navy treatment while preserving existing stage badges, copy, links, and interactions. X-Ray and MAGOO case-study heroes use their respective card artwork. The lab's fallback initials are suppressed when artwork is present; no new lab logo is implied.
+
+## Approved Frame of Reference identity — 2026-12-01
+
+Nolan approved the existing original `assets/images/logo.png` in `unyieldingclaw-dev/frame-of-reference` (revision `18d903349a78489a090d7fc9f8067d16b8886943`, `1254 × 1254` RGB) as Frame of Reference's primary artwork, including its use in the website's 64px `.project-app-icon` tile and 80px case-study header icon.
+
+`public/project-icons/frame-of-reference.png` is a `128 × 128` PNG derived through direct Lanczos resizing only—no cropping, recoloring, redraw, or simplification. The original `assets/images/logo.png` remains unchanged.
+
+- Source SHA-256: `0e5ae6e9d9d39e569d283e608d8867bcfd8801c9d9aab1cb9a78b3973ff4c506`
+- Website export SHA-256: `c505ef6be211469cfaefeb78fa33d7a1a956b8dcbe3e33fe511f08e0e9a6c9b6`
+
+The existing `/work/bowling-tracker/` route, bowling background illustration, copy, layout, and portfolio sawblade favicon remain unchanged. Application launcher icons and dedicated favicons are deferred to a separate pass.
