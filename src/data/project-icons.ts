@@ -9,4 +9,5 @@ export const projectIcons: Record<string, string> = {
   bowling: '/project-icons/frame-of-reference.png',
   xray: '/project-icons/project-x-ray.png',
   magoo: '/project-icons/magoo.png',
+  contextlab: '/project-icons/context-integrity-lab.png',
 };
