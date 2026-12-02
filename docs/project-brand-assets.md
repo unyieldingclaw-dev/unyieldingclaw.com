@@ -15,6 +15,7 @@ Repository exports are copied without alteration. PitLogic is the approved emble
 | tipsy | tipsy-bunghole | `public/icon-192.png` | `83f6667c26f1ac8a99ee1e342980e91d3309b75e` |
 | pitlogic | Approved ChatGPT copper master | emblem-only PNG export | See source hash below |
 | frame-of-reference | frame-of-reference | `assets/images/logo.png` (direct 128 × 128 Lanczos resize) | `18d903349a78489a090d7fc9f8067d16b8886943` |
+| context-integrity-lab | ACIL-Brand-Lab (approved master) | `exports/acil-logo-128.png` (direct 128 × 128 Lanczos resize) | See source hash below |
 
 SQA comes from `claude/branding-wordmark-c`, whose branding README records owner sign-off for C — Signature on 2026-11-25. Its main branch still contains the Flutter placeholder icon.
 
@@ -25,7 +26,7 @@ HE and MAGOO use raster derivatives of the approved artwork, rather than their s
 - Frame of Reference (repo `unyieldingclaw-dev/frame-of-reference`, formerly `Bowling-Tracker` / PinPlot): primary artwork approved on 2026-12-01 (`public/project-icons/frame-of-reference.png`, direct 128 × 128 Lanczos resize of `assets/images/logo.png`). Keeps the existing `/work/bowling-tracker/` route, card background illustration, and portfolio sawblade favicon; application launcher icons and dedicated favicons remain a separate pass.
 - Project X-Ray: discovery/design and a fictional-data UX prototype; no working scanner claim.
 - MAGOO: placeholder / branding only; no working app or integrations claim.
-- ACIL: public synthetic text-only pilot, with provisional observations; link to research instead of presenting it as a shipped application.
+- ACIL: public synthetic text-only pilot, with provisional observations; primary hexagonal logo approved on 2026-12-02 (`public/project-icons/context-integrity-lab.png`, direct 128 × 128 Lanczos resize of the untouched Brand Lab master). Preserves the research wording, status, tags, card background illustration, destination link to the research repository, and portfolio sawblade favicon instead of presenting it as a shipped application.
 - PMB is now a private repository; the preview corrects its access badge and removes its repository CTA. Existing source-linked evidence was not republished or expanded.
 
 ## Review scope
@@ -58,3 +59,14 @@ Nolan approved the existing original `assets/images/logo.png` in `unyieldingclaw
 - Website export SHA-256: `c505ef6be211469cfaefeb78fa33d7a1a956b8dcbe3e33fe511f08e0e9a6c9b6`
 
 The existing `/work/bowling-tracker/` route, bowling background illustration, copy, layout, and portfolio sawblade favicon remain unchanged. Application launcher icons and dedicated favicons are deferred to a separate pass.
+
+## Approved Agent Context Integrity Lab identity — 2026-12-02
+
+Nolan approved the selected hexagonal logo (`C:\Users\Mizzo\Claude\ACIL-Brand-Lab\Amber-linked plates in a blue hexagon.png`, `1254 × 1254` RGB) and its reviewed website-card appearance on 2026-12-02.
+
+`public/project-icons/context-integrity-lab.png` is the exact `128 × 128` PNG export (`C:\Users\Mizzo\Claude\ACIL-Brand-Lab\exports\acil-logo-128.png`) derived through direct Lanczos resizing only—no redraw, cropping, recoloring, flattening, or additional icon variants. The original master remains unchanged, and the ACIL research repository remains untouched.
+
+- Master SHA-256 (`Amber-linked plates in a blue hexagon.png`): `95ff67cc44f6b3ade9b89cfd266cbcf7a951c926da1bc5754bb1cc7286bc1386`
+- Website export SHA-256 (`exports/acil-logo-128.png` / `public/project-icons/context-integrity-lab.png`): `82e73da40593485d90e86db52122c230a68c5c8af96376403ce6b17b25a9ecfb`
+
+Wired through `src/data/project-icons.ts` for `visual="contextlab"`. The existing research wording, `Research pilot` status, tags, `context-integrity-lab.svg` background illustration, destination link, layout, and portfolio sawblade favicon remain unchanged.
