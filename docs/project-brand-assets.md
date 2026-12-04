@@ -8,7 +8,7 @@ Repository exports are copied without alteration. PitLogic is the approved emble
 | --- | --- | --- | --- |
 | pmb | personal-memory-bank | `assets/branding/icon-128.png` | `63a8542418f0c1f33d4b5326582187b216fce7ed` |
 | acr | ai-code-review-agent | `assets/branding/icon-128.png` | `4ae5b61e373c3fe8760e84ea6022303ae6b892cc` |
-| harness | harness-engineering | `assets/branding/icon-128.png` | `b6d5d4b7fa099f49ccbcac3b4077b09b1032df57` |
+| harness | Harness-Engineering-Brand-Lab (approved master) | `exports/he-interlock-128.png` (direct 128 × 128 Lanczos resize) | See source hash below |
 | magoo | MAGOO | `assets/branding/icon-128.png` | `b86fb8c95edeaa9e15e2478884ba75bd0735eff2` |
 | project-x-ray | project-x-ray | `assets/branding/icon-128.png` | `7a562b3f7597e8754f47cc155c0e43503ef8b6a9` |
 | sidequest | side-quest-atlas | `side_quest_atlas/web/icons/Icon-192.png` | `3c3b097468c3744f8fd6b7a064006c7daa032af1` |
@@ -19,7 +19,7 @@ Repository exports are copied without alteration. PitLogic is the approved emble
 
 SQA comes from `claude/branding-wordmark-c`, whose branding README records owner sign-off for C — Signature on 2026-11-25. Its main branch still contains the Flutter placeholder icon.
 
-HE and MAGOO use raster derivatives of the approved artwork, rather than their simplified SVG interpretations. PMB and ACR are the committed PNG icon exports described by their branding READMEs. X-Ray uses the small-size icon tile recommended by its brand guide. Tipsy uses its committed app icon, not the event artwork.
+MAGOO uses its approved Balanced raster crop, and HE uses a direct 128 × 128 Lanczos resize of its approved Brand Lab Interlock master rather than simplified SVG interpretations. PMB and ACR are the committed PNG icon exports described by their branding READMEs. X-Ray uses the small-size icon tile recommended by its brand guide. Tipsy uses its committed app icon, not the event artwork.
 
 ## Scope and remaining limits
 
@@ -70,3 +70,14 @@ Nolan approved the selected hexagonal logo (`C:\Users\Mizzo\Claude\ACIL-Brand-La
 - Website export SHA-256 (`exports/acil-logo-128.png` / `public/project-icons/context-integrity-lab.png`): `82e73da40593485d90e86db52122c230a68c5c8af96376403ce6b17b25a9ecfb`
 
 Wired through `src/data/project-icons.ts` for `visual="contextlab"`. The existing research wording, `Research pilot` status, tags, `context-integrity-lab.svg` background illustration, destination link, layout, and portfolio sawblade favicon remain unchanged.
+
+## Approved Harness Engineering Interlock identity — 2026-12-03
+
+Nolan approved the standalone blue-and-silver Interlock logo (`C:\Users\Mizzo\Claude\Harness-Engineering-Brand-Lab\D Interlock Emblem.png`, `1254 × 1254` RGB) and its reviewed website-card appearance for Harness Engineering on 2026-12-03.
+
+`public/project-icons/harness.png` is an exact byte-for-byte copy of `C:\Users\Mizzo\Claude\Harness-Engineering-Brand-Lab\exports\he-interlock-128.png`, derived via direct `128 × 128` Lanczos resizing only—no cropping, redrawing, recoloring, or simplification. The original master remains unchanged, MAGOO's approved identity remains unchanged, and the `harness-engineering` repository remains untouched for this step. Compared side-by-side at 128px, 64px, and 32px (and in website card context), the reviewed Harness Engineering and MAGOO icons are clearly distinguishable at the reviewed sizes.
+
+- Master SHA-256 (`D Interlock Emblem.png`): `bde3b8d499658c1f93b79882edb55c1e5e0266c52fc6098b1e6a142f38efa4b7`
+- Website export SHA-256 (`exports/he-interlock-128.png` / `public/project-icons/harness.png`): `d02e48fc69f6f4c00d2e8403d0cb4bfe4b10b6fb30197750bd6ce7c92d694178`
+
+Keeps the existing `src/data/project-icons.ts` mapping (`harness: '/project-icons/harness.png'`) and filename. All website copy, status, tags, background illustrations (`harness-engineering.svg`), links, layout, effects, and the portfolio sawblade favicon remain unchanged.
