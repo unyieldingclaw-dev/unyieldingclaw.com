@@ -6,8 +6,8 @@ Repository exports are copied without alteration. PitLogic is the approved emble
 
 | Site asset | Source repository | File | Source revision |
 | --- | --- | --- | --- |
-| pmb | personal-memory-bank | `assets/branding/icon-128.png` | `63a8542418f0c1f33d4b5326582187b216fce7ed` |
-| acr | ai-code-review-agent | `assets/branding/icon-128.png` | `4ae5b61e373c3fe8760e84ea6022303ae6b892cc` |
+| pmb | PMB-Brand-Lab (approved raster emblem crop) | `exports/pmb-emblem-crop-128.png` (direct 128 × 128 Lanczos resize of 768 × 768 crop) | See source hash below |
+| acr | ACR-Brand-Lab (approved raster emblem crop) | `exports/acr-emblem-crop-128.png` (direct 128 × 128 Lanczos resize of 960 × 960 square crop) | See source hash below |
 | harness | Harness-Engineering-Brand-Lab (approved master) | `exports/he-interlock-128.png` (direct 128 × 128 Lanczos resize) | See source hash below |
 | magoo | MAGOO | `assets/branding/icon-128.png` | `b86fb8c95edeaa9e15e2478884ba75bd0735eff2` |
 | project-x-ray | project-x-ray | `assets/branding/icon-128.png` | `7a562b3f7597e8754f47cc155c0e43503ef8b6a9` |
@@ -19,7 +19,7 @@ Repository exports are copied without alteration. PitLogic is the approved emble
 
 SQA comes from `claude/branding-wordmark-c`, whose branding README records owner sign-off for C — Signature on 2026-11-25. Its main branch still contains the Flutter placeholder icon.
 
-MAGOO uses its approved Balanced raster crop, and HE uses a direct 128 × 128 Lanczos resize of its approved Brand Lab Interlock master rather than simplified SVG interpretations. PMB and ACR are the committed PNG icon exports described by their branding READMEs. X-Ray uses the small-size icon tile recommended by its brand guide. Tipsy uses its committed app icon, not the event artwork.
+MAGOO uses its approved Balanced raster crop, HE uses a direct 128 × 128 Lanczos resize of its approved Brand Lab Interlock master, and PMB and ACR use direct 128 × 128 Lanczos exports from their approved Brand Lab raster emblem-only crops rather than simplified SVG interpretations. X-Ray uses the small-size icon tile recommended by its brand guide. Tipsy uses its committed app icon, not the event artwork.
 
 ## Scope and remaining limits
 
@@ -81,3 +81,27 @@ Nolan approved the standalone blue-and-silver Interlock logo (`C:\Users\Mizzo\Cl
 - Website export SHA-256 (`exports/he-interlock-128.png` / `public/project-icons/harness.png`): `d02e48fc69f6f4c00d2e8403d0cb4bfe4b10b6fb30197750bd6ce7c92d694178`
 
 Keeps the existing `src/data/project-icons.ts` mapping (`harness: '/project-icons/harness.png'`) and filename. All website copy, status, tags, background illustrations (`harness-engineering.svg`), links, layout, effects, and the portfolio sawblade favicon remain unchanged.
+
+## Approved PMB and ACR raster emblem-only identities — 2026-12-05
+
+Nolan approved the reviewed raster emblem-only crops derived from the recovered original PMB and ACR raster concepts for the portfolio's `pmb` and `acr` icons on 2026-12-05. Both originals were recovered unchanged from `C:\Users\Mizzo\Downloads\PMB-ACR-approved-branding-assets.zip` (archive SHA-256 `7B663CCB574EB0E3B5E49886D4209438618DF23790CC70B789570034E07448D2`). Both `personal-memory-bank` and `ai-code-review-agent` repositories remain untouched for this step (website integration only; repository branding updates will follow separately).
+
+### Personal Memory Bank (`public/project-icons/pmb.png`)
+
+`public/project-icons/pmb.png` is an exact byte-for-byte copy of `C:\Users\Mizzo\Claude\PMB-Brand-Lab\exports\pmb-emblem-crop-128.png`, derived via direct `128 × 128` Lanczos downsampling from the emblem-only square crop `(242, 92, 1010, 860)` (`768 × 768` RGB, zero padding, zero wordmark pixels) of the untouched `1254 × 1254` RGB original. No redrawing, recoloring, or simplification was performed.
+
+- Archive member: `PMB-ACR-branding-kit/pmb/approved-concept-original.png`
+- Untouched original SHA-256 (`PMB-Brand-Lab\originals\approved-concept-original.png`): `C7DC5CE0A47B91C2DBDBCDDAEB7FA38F0F11A932CEC13EF3C4DCFD9494383377`
+- Emblem-only square crop SHA-256 (`exports/pmb-emblem-crop-768.png`, `768 × 768`): `6FEB5B8D5550E0BA6AA28C1B6C3CD4DDE591BEA0C8CABA8D1CB61B33AAA57408`
+- Website export SHA-256 (`exports/pmb-emblem-crop-128.png` / `public/project-icons/pmb.png`, `128 × 128`): `2B91AABCDEEF2342279284D2808F5CE0C45014C4ED8E80B7F811FF8F18D6A788`
+
+### AI Code Review Agent (`public/project-icons/acr.png`)
+
+`public/project-icons/acr.png` is an exact byte-for-byte copy of `C:\Users\Mizzo\Claude\ACR-Brand-Lab\exports\acr-emblem-crop-128.png`, derived via direct `128 × 128` Lanczos downsampling from the `960 × 960` RGB emblem-only square master: untouched emblem crop `(146, 0, 1106, 836)` (`960 × 836`, stopping 8px above the `y = 844` wordmark so the wider `905 × 696` emblem stays uncropped) centered vertically (`+24px` y-offset) on a `960 × 960` canvas filled with the exact sampled background `#010820` (`RGB(1, 8, 32)`). No redrawing, recoloring, cropping of emblem pixels, or simplification was performed.
+
+- Archive member: `PMB-ACR-branding-kit/acr/approved-concept-original.png`
+- Untouched original SHA-256 (`ACR-Brand-Lab\originals\approved-concept-original.png`): `5DDF7D482A4458BF331FD9341A8EB9067CF1BDB23536DEDDBA03FA315CA3B403`
+- Emblem-only square crop SHA-256 (`exports/acr-emblem-crop-960.png`, `960 × 960`): `909E564ECD398DDE500CCD22CCE8481CDC0B3CB64A027A6B43FC97DFEB875FF8`
+- Website export SHA-256 (`exports/acr-emblem-crop-128.png` / `public/project-icons/acr.png`, `128 × 128`): `090CB48DEAB73DCA04DBA27D50B66EDA5133C2E8311CA4315631552A1B08F634`
+
+Both keep their existing `src/data/project-icons.ts` mappings (`pmb: '/project-icons/pmb.png'`, `acr: '/project-icons/acr.png'`) and filenames. All website copy, status, tags, background illustrations, links, layout, effects, other project icons, and the portfolio sawblade favicon remain unchanged.
